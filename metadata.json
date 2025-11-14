@@ -1,0 +1,7 @@
+{
+  "name": "BizNexus – Business Innovation Platform",
+  "description": "An AI-powered web platform that helps entrepreneurs develop, analyze, and launch business ideas effectively. It guides users from idea creation to business planning and investor simulation, helping them build startup skills and pitch like professionals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
